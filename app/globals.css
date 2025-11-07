@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --pastel-pink: #FFB6C1;
+  --pastel-blue: #B4C7E7;
+  --pastel-purple: #D4C5F9;
+  --pastel-yellow: #FFFACD;
+  --pastel-green: #C1FFC1;
+  --dark-bg: #1a1a2e;
+  --light-text: #eaeaea;
+  --accent: #7B68EE;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: linear-gradient(135deg, var(--pastel-blue) 0%, var(--pastel-purple) 100%);
+  min-height: 100vh;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* Brutalist Neumorphism Styles */
+.neomorph-card {
+  background: rgba(255, 255, 255, 0.25);
+  backdrop-filter: blur(10px);
+  border: 3px solid rgba(0, 0, 0, 0.8);
+  box-shadow: 
+    8px 8px 0px rgba(0, 0, 0, 0.8),
+    inset 4px 4px 8px rgba(255, 255, 255, 0.5),
+    inset -4px -4px 8px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s cubic-bezier(0.68, -0.55, 0.265, 1.55);
+}
+
+.neomorph-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 
+    12px 12px 0px rgba(0, 0, 0, 0.8),
+    inset 4px 4px 8px rgba(255, 255, 255, 0.5),
+    inset -4px -4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.neomorph-button {
+  background: linear-gradient(145deg, var(--pastel-pink), var(--pastel-purple));
+  border: 3px solid rgba(0, 0, 0, 0.9);
+  box-shadow: 
+    6px 6px 0px rgba(0, 0, 0, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.6);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.neomorph-button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 
+    8px 8px 0px rgba(0, 0, 0, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.6);
+}
+
+.neomorph-button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 
+    2px 2px 0px rgba(0, 0, 0, 0.9),
+    inset 2px 2px 4px rgba(255, 255, 255, 0.6);
+}
+
+.neomorph-input {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(5px);
+  border: 3px solid rgba(0, 0, 0, 0.8);
+  box-shadow: 
+    inset 4px 4px 8px rgba(0, 0, 0, 0.15),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.5);
+  transition: all 0.3s ease;
+}
+
+.neomorph-input:focus {
+  outline: none;
+  border-color: var(--accent);
+  box-shadow: 
+    inset 4px 4px 8px rgba(0, 0, 0, 0.15),
+    inset -4px -4px 8px rgba(255, 255, 255, 0.5),
+    0 0 0 3px rgba(123, 104, 238, 0.3);
+}
+
+.brutalist-text {
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  text-shadow: 3px 3px 0px rgba(0, 0, 0, 0.3);
+}
+
+.parallax-layer {
+  will-change: transform;
+  transition: transform 0.1s ease-out;
+}
+
+.blur-coming-soon {
+  filter: blur(8px);
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+/* Glassmorphism effects */
+.glass-effect {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(20px);
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.1);
+  border: 2px solid rgba(0, 0, 0, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--accent);
+  border: 2px solid rgba(0, 0, 0, 0.8);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--pastel-pink);
+}
+
+/* Animations */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgba(123, 104, 238, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 40px rgba(123, 104, 238, 0.8);
+  }
+}
+
+.pulse-glow {
+  animation: pulse-glow 3s ease-in-out infinite;
+}
+
+/* Code block styling */
+pre {
+  background: rgba(0, 0, 0, 0.8);
+  border: 3px solid rgba(255, 255, 255, 0.2);
+  padding: 1rem;
+  overflow-x: auto;
+  font-family: 'Courier New', monospace;
+}
+
+code {
+  color: var(--pastel-green);
+  font-family: 'Courier New', monospace;
+}
+
+/* Analysis table styling */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+table thead tr {
+  background: rgba(123, 104, 238, 0.1);
+}
+
+table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+table th,
+table td {
+  text-align: left;
+  padding: 0.75rem 1rem;
+}
+
+@media (max-width: 768px) {
+  table {
+    font-size: 0.875rem;
+  }
+  
+  table th,
+  table td {
+    padding: 0.5rem;
+  }
+}
+
