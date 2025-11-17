@@ -10,7 +10,12 @@
     "skipLibCheck": true,
     "forceConsistentCasingInFileNames": true,
     "resolveJsonModule": true,
-    "moduleResolution": "node"
+    "moduleResolution": "node",
+    "baseUrl": "./",
+    "paths": {
+      "openai": ["./node_modules/openai/index.d.ts"],
+      "openai/*": ["./node_modules/openai/*"]
+    }
   },
   "include": ["src/**/*"],
   "exclude": ["node_modules"]
