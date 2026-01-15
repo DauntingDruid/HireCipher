@@ -1,5 +1,10 @@
 # 🔐 HireCipher
 
+<img width="350" height="300" alt="Screenshot 2026-01-16 at 2 28 10 AM" src="https://github.com/user-attachments/assets/3814a1b2-5efd-403e-8cc0-a7955641a467" />
+<img width="350" height="300" alt="Screenshot 2026-01-16 at 2 30 06 AM" src="https://github.com/user-attachments/assets/57de1efa-f557-4d68-a733-7bae3e2c2b59" />
+<img width="350" height="300" alt="Screenshot 2026-01-16 at 2 30 51 AM" src="https://github.com/user-attachments/assets/4929db66-98cf-411a-a85c-011acef5db7a" />
+<img width="350" height="300" alt="Screenshot 2026-01-16 at 2 31 33 AM" src="https://github.com/user-attachments/assets/5ad7d964-bcb7-40ec-9661-2436eae1cbf2" />
+
 > **"We decode how hiring systems think."**
 
 A beautiful brutalist neumorphism-styled platform that helps candidates optimize their resumes for ATS (Applicant Tracking Systems) using AI-powered analysis.
